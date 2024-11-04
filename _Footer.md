@@ -1,0 +1,1 @@
+Flatpak Installer Copyright (C) 2024 Elias Feliciano
