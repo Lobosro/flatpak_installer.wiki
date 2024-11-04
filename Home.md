@@ -4,5 +4,5 @@
  <h2>Index</h2>
  <ul>
   <li><h3>Install</h3></li>
-  <li><a href="https://github.com/Lobosro/flatpak_installer/wiki/Arguments#arguments"><h3>Arguments</h3><a></li>
+  <li><h3>Arguments</h3></li>
  </ul>
