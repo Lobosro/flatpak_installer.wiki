@@ -3,6 +3,6 @@
  <p></p>
  <h2>Index</h2>
  <ul>
-  <li>Install</li>
-  <li>Arguments</li>
+  <li><h3>Install</h3></li>
+  <li><h3>Arguments</h3></li>
  </ul>
